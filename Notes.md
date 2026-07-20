@@ -1,0 +1,22 @@
+
+## 2026-07-20
+
+30-min task: Build the complete daily-study-journal repo, create 5 subject folders, configure git files and unified Notes.md for daily summary.
+
+### What did I learn today?
+
+1. Built separated folders for English learning, paper reading, Python coding and QSPR research to classify different study content clearly.
+2. Learned to create whole repo structure with one batch terminal command instead of manual creation.
+3. Adopt single Notes.md file to record all daily reflections, no separate date files or logs folder for simpler management.
+
+### What confused me?
+
+1. At the beginning, the empty repo caused git add . to show no trackable files.
+2. I haven’t mastered quick operations to append new daily log block to Notes.md.
+3. Not fully familiar with standardized git commit message writing rules.
+
+### What will I do first tomorrow?
+
+1. Write a small computational chemistry script and save it under Python folder.
+2. Sort English vocabulary learning materials into English directory.
+3. Practice standard git add/commit/push workflow for daily update.
