@@ -1,4 +1,3 @@
-
 ## 2026-07-20
 
 30-min task: Build the complete daily-study-journal repo, create 5 subject folders, configure git files and unified Notes.md for daily summary.
@@ -15,7 +14,29 @@
 2. I haven’t mastered quick operations to append new daily log block to Notes.md.
 3. Not fully familiar with standardized git commit message writing rules.
 
+
+
+
+
+### Self-AttentionWhat will I do first tomorrow?
+
+### What did I learn today?
+
+* ✅ The complete Transformer pipeline
+* ✅ How ChatGPT processes your prompt
+* ✅ How all the components connect
+* ✅ Where training and inference fit into the process
+* ✅ How this knowledge applies to chemistry AI
+
+### What confused me?
+
+
+
 ### What will I do first tomorrow?
+
+What is an LLM? How is it different from a Transformer?
+
+
 
 1. Write a small computational chemistry script and save it under Python folder.
 2. Sort English vocabulary learning materials into English directory.
